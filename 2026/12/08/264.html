@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fabric for Minecraft 26.4 | Fabric</title>
+  <meta name="description" content="Minecraft 26.4 - the Deep Freeze game drop - releases December 8th, with some changes that will affect most mod developers.">
+  <link rel="canonical" href="https://fabricmc.net/2026/12/08/264.html">
+  <meta property="og:title" content="Fabric for Minecraft 26.4">
+  <meta property="og:description" content="Minecraft 26.4 - the Deep Freeze game drop - releases December 8th, with some changes that will affect most mod developers.">
+  <meta property="og:url" content="https://fabricmc.net/2026/12/08/264.html">
+  <meta property="og:site_name" content="Fabric">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary">
+  <meta property="twitter:title" content="Fabric for Minecraft 26.4">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Fabric for Minecraft 26.4","description":"Minecraft 26.4 - the Deep Freeze game drop - releases December 8th, with some changes that will affect most mod developers.","url":"https://fabricmc.net/2026/12/08/264.html","datePublished":"2026-12-08T00:00:00.000Z","dateModified":"2026-12-08T00:00:00.000Z"}</script>
+  <meta property="article:published_time" content="2026-12-08T00:00:00.000Z">
+  <link rel="stylesheet" href="/assets/main-325255e3a04b.css">
+  <link rel="stylesheet" media="(prefers-color-scheme: dark)" href="/assets/dark-1d3db0ae3ed5.css">
+  <link type="application/atom+xml" rel="alternate" href="https://fabricmc.net/feed.xml" title="Fabric">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon.png">
+</head>
+<body><header class="site-header" role="banner">
+
+  <div class="wrapper">
+    <div class="site-header-logo">
+      <a class="site-title" rel="author" href="/"><img src="/assets/logo.png" style="image-rendering: pixelated;" width="52" height="56" alt="charset"></img> Fabric</a>
+    </div>
+      <nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger">
+          
+            <a class="page-link" href="/use/installer/">
+              Download
+            </a>
+          
+            <a class="page-link" href="/blog/">
+              Blog
+            </a>
+          
+            <a class="page-link" href="/develop/">
+              Develop
+            </a>
+          
+            <a class="page-link" href="/discuss/">
+              Discuss
+            </a>
+          
+            <a class="page-link" href="https://docs.fabricmc.net/">
+              Docs
+            </a>
+          
+        </div>
+      </nav>
+  </div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">Fabric for Minecraft 26.4</h1>
+    <p class="post-meta">
+      <time class="dt-published" datetime="2026-12-08T00:00:00.000Z" itemprop="datePublished">Dec 8, 2026
+      </time></p>
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    <p>Minecraft 26.4 - the Deep Freeze game drop - releases December 8th, with some changes that will affect most mod developers.</p>
+<p>As always, <strong>we ask all players to be patient, and give mod developers time to update to this new version</strong>. We kindly ask everyone not to pester them. <strong>We also recommend all players make backups of their worlds</strong>.</p>
+<p>Here is a list of several major modder-facing changes in this version, using the names provided by the unobfuscated game.</p>
+<h2 id="fabric-changes" tabindex="-1">Fabric changes</h2>
+<p>Developers should use Loom 1.19 and Gradle 9.8.0 (at the time of writing) to develop mods for Minecraft 26.4. Players should install the latest stable version of Fabric Loader (currently 0.20.1).</p>
+<h3 id="api-removals" tabindex="-1">API removals</h3>
+<p>Various APIs have been removed due to vanilla refactors. All of the functionality provided by these APIs is now available through other means, either in vanilla or in new APIs.</p>
+<p>The following APIs have been removed:</p>
+<ul>
+<li><code>PoiHelper</code> - replaced with vanilla <code>PoiTypes#register</code></li>
+<li><code>BlockEntityRendererRegistry</code> - replaced with vanilla <code>BlockEntityRenderers</code>.</li>
+<li><code>EntityRendererRegistry</code> - replaced with vanilla <code>EntityRenderers</code>.</li>
+<li><code>ArgumentTypeRegistry</code> - replaced with vanilla <code>Registry.register(BuiltInRegistries.COMMAND_ARGUMENT_TYPE, &lt;Identifier&gt;, &lt;ExampleArgument&gt;.TYPE)</code></li>
+</ul>
+<h3 id="key-mapping-context" tabindex="-1">Key Mapping Context</h3>
+<p>Fabric API 0.167.0 introduces an <a href="https://github.com/FabricMC/fabric-api/pull/5691">API for adding contexts to key mappings</a>, allow developers to register key mappings that won’t conflict with others in a diffrent context. Mods can use <code>IN_GAME</code>, <code>IN_SCREEN</code>, or <code>ALL</code>, or define their own context. Contexts control when mappings are active and whether they show as conflicts in the controls screen.</p>
+<p>For example, this mapping is only active when no screen is open:</p>
+<pre><code class="language-java"><span class="token class-name">KeyMappingHelper</span><span class="token punctuation">.</span><span class="token function">registerKeyMapping</span><span class="token punctuation">(</span>
+    <span class="token keyword">new</span> <span class="token class-name">KeyMapping</span><span class="token punctuation">(</span><span class="token string">"key.example.action"</span><span class="token punctuation">,</span> <span class="token class-name">InputConstants<span class="token punctuation">.</span>G</span><span class="token punctuation">,</span> <span class="token class-name">KeyMapping<span class="token punctuation">.</span>Category</span><span class="token punctuation">.</span><span class="token constant">MISC</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+    <span class="token class-name">KeyMappingContext</span><span class="token punctuation">.</span><span class="token constant">IN_GAME</span>
+<span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<h3 id="advancement-api" tabindex="-1">Advancement API</h3>
+<p>Fabric API 0.161.0 introduced the <a href="https://github.com/FabricMC/fabric-api/pull/5499">Advancement API</a>, a way for mods to safely modify advancements to add or remove criteria, replace advancements entirely.</p>
+<p>For example, the following example could be used to add a <code>TATER</code> effect to the criteria of the ‘A Furious Cocktail’ and ‘How Did We Get Here?’ advancements.</p>
+<pre><code class="language-java"><span class="token class-name">AdvancementEvents</span><span class="token punctuation">.</span><span class="token constant">MODIFY</span><span class="token punctuation">.</span><span class="token function">register</span><span class="token punctuation">(</span><span class="token punctuation">(</span>identifier<span class="token punctuation">,</span> builder<span class="token punctuation">,</span> advancementSource<span class="token punctuation">,</span> provider<span class="token punctuation">)</span> <span class="token operator">-></span> <span class="token punctuation">{</span>
+    <span class="token keyword">if</span> <span class="token punctuation">(</span>identifier<span class="token punctuation">.</span><span class="token function">getNamespace</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">equals</span><span class="token punctuation">(</span><span class="token string">"minecraft"</span><span class="token punctuation">)</span> <span class="token operator">&amp;&amp;</span> <span class="token punctuation">(</span>identifier<span class="token punctuation">.</span><span class="token function">getPath</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">equals</span><span class="token punctuation">(</span><span class="token string">"nether/all_potions"</span><span class="token punctuation">)</span> <span class="token operator">||</span> identifier<span class="token punctuation">.</span><span class="token function">getPath</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">equals</span><span class="token punctuation">(</span><span class="token string">"nether/all_effects"</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        builder<span class="token punctuation">.</span><span class="token function">addCriterion</span><span class="token punctuation">(</span><span class="token string">"tater"</span><span class="token punctuation">,</span> <span class="token class-name">EffectsChangedTrigger<span class="token punctuation">.</span>TriggerInstance</span><span class="token punctuation">.</span><span class="token function">hasEffects</span><span class="token punctuation">(</span>
+            <span class="token class-name">MobEffectsPredicate<span class="token punctuation">.</span>Builder</span><span class="token punctuation">.</span><span class="token function">effects</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">and</span><span class="token punctuation">(</span><span class="token class-name">ExampleModEffects</span><span class="token punctuation">.</span><span class="token constant">TATER</span><span class="token punctuation">)</span>
+        <span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+        builder<span class="token punctuation">.</span><span class="token function">requireCriterion</span><span class="token punctuation">(</span><span class="token string">"tater"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<h3 id="mod-protocol" tabindex="-1">Mod Protocol</h3>
+<p>Fabric API 0.167.0 introduced the <a href="https://github.com/FabricMC/fabric-api/pull/4011">Mod Protocol API</a>, a simple way for a mods to quickly check if they are present on client/server, while also allowing for prevention of joining if it’s missing on either side (through not being forced to). It can be also used for syncing the versions for general networking API usage or feature toggling, without making the server/client incompatible with vanilla clients/servers.</p>
+<p>Mod protocol version can be defined in your <code>fabric.mod.json</code>, please see the <a href="https://maven.fabricmc.net/docs/fabric-api-0.169.2+26.4/net/fabricmc/fabric/api/modprotocol/v1/package-summary.html">Javadocs</a> for more information.</p>
+<h3 id="rendering" tabindex="-1">Rendering</h3>
+<p>For changes to <code>LevelRenderEvents</code>, see <a href="https://github.com/FabricMC/fabric-api/pull/5696">this PR</a>. For changes to FRAPI, see <a href="https://github.com/FabricMC/fabric-api/pull/5723">this PR</a>. For Minecraft changes, see the Minecraft changes section below and the linked NeoForged porting “primer”.</p>
+<h3 id="jit-events" tabindex="-1">JIT Events</h3>
+<p>Events can now have their invokers generated by Fabric API, instead of being written by hand. The generated invokers call each listener from its own call site, which lets the JIT inline them, and are many times faster than the usual loop when an event has several listeners.</p>
+<p><code>EventFactory.create</code> calls every listener in order, and takes a <code>Behavior</code> for events that return a value:</p>
+<pre><code class="language-java"><span class="token comment">// Before</span>
+<span class="token keyword">public</span> <span class="token keyword">static</span> <span class="token keyword">final</span> <span class="token class-name">Event</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">AllowDamage</span><span class="token punctuation">></span></span> <span class="token constant">ALLOW_DAMAGE</span> <span class="token operator">=</span> <span class="token class-name">EventFactory</span><span class="token punctuation">.</span><span class="token function">createArrayBacked</span><span class="token punctuation">(</span><span class="token class-name">AllowDamage</span><span class="token punctuation">.</span><span class="token keyword">class</span><span class="token punctuation">,</span> callbacks <span class="token operator">-></span> <span class="token punctuation">(</span>entity<span class="token punctuation">,</span> source<span class="token punctuation">,</span> amount<span class="token punctuation">)</span> <span class="token operator">-></span> <span class="token punctuation">{</span>
+    <span class="token keyword">for</span> <span class="token punctuation">(</span><span class="token class-name">AllowDamage</span> callback <span class="token operator">:</span> callbacks<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+        <span class="token keyword">if</span> <span class="token punctuation">(</span><span class="token operator">!</span>callback<span class="token punctuation">.</span><span class="token function">allowDamage</span><span class="token punctuation">(</span>entity<span class="token punctuation">,</span> source<span class="token punctuation">,</span> amount<span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+            <span class="token keyword">return</span> <span class="token boolean">false</span><span class="token punctuation">;</span>
+        <span class="token punctuation">}</span>
+    <span class="token punctuation">}</span>
+
+    <span class="token keyword">return</span> <span class="token boolean">true</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// After</span>
+<span class="token keyword">public</span> <span class="token keyword">static</span> <span class="token keyword">final</span> <span class="token class-name">Event</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">AllowDamage</span><span class="token punctuation">></span></span> <span class="token constant">ALLOW_DAMAGE</span> <span class="token operator">=</span> <span class="token class-name">EventFactory</span><span class="token punctuation">.</span><span class="token function">create</span><span class="token punctuation">(</span><span class="token class-name">AllowDamage</span><span class="token punctuation">.</span><span class="token keyword">class</span><span class="token punctuation">,</span> <span class="token class-name">EventFactory<span class="token punctuation">.</span>Behavior</span><span class="token punctuation">.</span><span class="token constant">STOP_ON_FALSE</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<p>The available behaviors are <code>INVOKE_ALL</code>, <code>FIRST_NON_NULL</code>, <code>STOP_ON_FALSE</code>, <code>STOP_ON_TRUE</code>, <code>ALL_TRUE</code>, <code>ANY_TRUE</code> and <code>CHAIN</code>. Events that stop at the first result other than a pass value, like <code>EventResult.PASS</code>, can use <code>EventFactory.invokerUntil</code>. An <code>ExceptionHandling</code> can be passed to catch exceptions thrown by listeners.</p>
+<p>Existing events created with <code>createArrayBacked</code> keep working, so migrating is optional. The generated invokers are meant for events held in <code>static final</code> fields. Events created per object, like per screen, should keep their lambda. Migrating them works, but brings no benefit, as every new event generates its own classes.</p>
+<h3 id="data-driven-biome-modification" tabindex="-1">Data-Driven Biome Modification</h3>
+<p>Fabric API 0.166.0 adds <a href="https://github.com/FabricMC/fabric-api/pull/5672">data-driven biome modifications</a> through datapacks, comparable to the NeoForge biome modification system.</p>
+<p>Modifiers run alongside existing Java biome modifications using the same phases and contexts. Built-in types (listed below) support adding/removing features, carvers, and mob spawns, setting environment attributes, and disabling data entries. Mods can register custom modifier types.</p>
+<ul>
+<li><code>fabric:add_features</code>: Adds a feature to a biome.</li>
+<li><code>fabric:remove_features</code>: Removes a feature from a biome.</li>
+<li><code>fabric:add_spawns</code>: Adds mob spawns to a biome.
+<ul>
+<li><code>fabric:remove_spawns</code>: Removes mob spawns from a biome.</li>
+</ul>
+</li>
+<li><code>fabric:add_carvers</code>: Adds carvers to a biome.</li>
+<li><code>fabric:remove_carvers</code>: Removes carvers from a biome.</li>
+<li><code>fabric:set_attributes</code>: Sets environment attributes on a biome.</li>
+<li><code>fabric:none</code>. No op, can be used to disable modifications.</li>
+</ul>
+<p>Biome modification files can be added to <code>data/&lt;modid&gt;/fabric/biome_modifier</code> and can be data-generated using <code>FabricDynamicRegistryProvider</code>.</p>
+<p>As an example, the following JSON could be used to remove zombies from Plains biomes.</p>
+<pre><code class="language-json"><span class="token punctuation">{</span>
+  <span class="token property">"type"</span><span class="token operator">:</span> <span class="token string">"fabric:remove_spawns"</span><span class="token punctuation">,</span>
+  <span class="token property">"biomes"</span><span class="token operator">:</span> <span class="token string">"minecraft:plains"</span><span class="token punctuation">,</span>
+  <span class="token property">"entity_types"</span><span class="token operator">:</span> <span class="token string">"minecraft:zombie"</span>
+<span class="token punctuation">}</span>
+</code></pre>
+<h2 id="minecraft-changes" tabindex="-1">Minecraft changes</h2>
+<p>26.4’s technical changes are focused primarily on rendering (as always), fluids, a new client registry system, commands, and sounds. We have only listed a few of the major non-rendering changes not covered in the previous section here. For a more comprehensive list of changes, please see <a href="https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md">NeoForged’s upcoming porting “primer”</a>.</p>
+<h3 id="client-registries" tabindex="-1">Client Registries</h3>
+<p>Rather than using maps, various client-only APIs now make use of a new client registry system. Methods used to register to these maps now require providing a client registry, and in some cases require casts.</p>
+<p><strong>Block Entity Renderers</strong></p>
+<pre><code class="language-java"><span class="token class-name">BlockEntityRenderers</span><span class="token punctuation">.</span><span class="token function">register</span><span class="token punctuation">(</span><span class="token punctuation">(</span><span class="token class-name">WritableRegistry</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">BlockEntityRendererProvider</span><span class="token punctuation">&lt;</span><span class="token operator">?</span><span class="token punctuation">,</span><span class="token operator">?</span><span class="token punctuation">></span><span class="token punctuation">></span></span><span class="token punctuation">)</span> <span class="token class-name">BuiltInClientRegistries</span><span class="token punctuation">.</span><span class="token constant">BLOCK_ENTITY_RENDERER</span><span class="token punctuation">,</span> <span class="token class-name">ModBlockEntities</span><span class="token punctuation">.</span><span class="token constant">COUNTER_BLOCK_ENTITY</span><span class="token punctuation">,</span> <span class="token class-name">CounterBlockEntityRenderer</span><span class="token operator">::</span><span class="token keyword">new</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<p><strong>Special Model Renderers</strong></p>
+<pre><code class="language-java"><span class="token class-name">Registry</span><span class="token punctuation">.</span><span class="token function">register</span><span class="token punctuation">(</span><span class="token class-name">BuiltInClientRegistries</span><span class="token punctuation">.</span><span class="token constant">SPECIAL_MODEL_RENDERER_TYPE</span><span class="token punctuation">,</span> <span class="token class-name">ExampleMod</span><span class="token punctuation">.</span><span class="token function">id</span><span class="token punctuation">(</span><span class="token string">"guidite_shield"</span><span class="token punctuation">)</span><span class="token punctuation">,</span> <span class="token class-name">GuiditeShieldSpecialRenderer<span class="token punctuation">.</span>Unbaked</span><span class="token punctuation">.</span><span class="token constant">MAP_CODEC</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<p><strong>Menu Screens</strong></p>
+<pre><code class="language-java"><span class="token class-name">MenuScreens</span><span class="token punctuation">.</span><span class="token function">register</span><span class="token punctuation">(</span><span class="token punctuation">(</span><span class="token class-name">WritableRegistry</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">MenuScreens<span class="token punctuation">.</span>ScreenConstructor</span><span class="token punctuation">&lt;</span><span class="token operator">?</span><span class="token punctuation">,</span><span class="token operator">?</span><span class="token punctuation">></span><span class="token punctuation">></span></span><span class="token punctuation">)</span> <span class="token class-name">BuiltInClientRegistries</span><span class="token punctuation">.</span><span class="token constant">MENU_SCREEN</span><span class="token punctuation">,</span> <span class="token class-name">ModMenuTypes</span><span class="token punctuation">.</span><span class="token constant">UPGRADING_MENU_TYPE</span><span class="token punctuation">,</span> <span class="token class-name">UpgradingScreen</span><span class="token operator">::</span><span class="token keyword">new</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<p><strong>Item Tint Sources</strong></p>
+<pre><code class="language-java"><span class="token class-name">Registry</span><span class="token punctuation">.</span><span class="token function">register</span><span class="token punctuation">(</span><span class="token class-name">BuiltInClientRegistries</span><span class="token punctuation">.</span><span class="token constant">ITEM_TINT_SOURCE_TYPE</span><span class="token punctuation">,</span> <span class="token class-name">ExampleMod</span><span class="token punctuation">.</span><span class="token function">id</span><span class="token punctuation">(</span><span class="token string">"color"</span><span class="token punctuation">)</span><span class="token punctuation">,</span> <span class="token class-name">RainTintSource</span><span class="token punctuation">.</span><span class="token constant">MAP_CODEC</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<p><strong>Entity Renderers</strong></p>
+<pre><code class="language-java"><span class="token class-name">EntityRenderers</span><span class="token punctuation">.</span><span class="token function">register</span><span class="token punctuation">(</span><span class="token class-name">BuiltInClientRegistries</span><span class="token punctuation">.</span><span class="token constant">ENTITY_RENDERER</span><span class="token punctuation">,</span> <span class="token class-name">ModEntityTypes</span><span class="token punctuation">.</span><span class="token constant">MINI_GOLEM</span><span class="token punctuation">,</span> <span class="token class-name">MiniGolemEntityRenderer</span><span class="token operator">::</span><span class="token keyword">new</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<h3 id="commands" tabindex="-1">Commands</h3>
+<p>Commands have undergone significant changes to allow serializing via <code>Codec</code>s. <strong>Despite arguments and suggestion types from Brigadier continuing to compile in <code>.suggests</code> and <code>.requires</code> methods, they will cause crashes when a world is loaded.</strong>. This blog post only scratches the surface with regards to the changes, for more information please see the <a href="https://github.com/ChampionAsh5357/neoforged-github/blob/port/26.4/primers/26.4/index.md#command-shift">NeoForge primer</a>.</p>
+<h4 id="argument-types" tabindex="-1">Argument Types</h4>
+<p>Argument types from Brigadier now have Minecraft equivalents that must be used.</p>
+<ul>
+<li><code>StringArgumentType</code>-&gt;<code>StringArgument</code></li>
+<li><code>IntegerArgumentType</code>-&gt;<code>IntegerArgument</code></li>
+<li><code>FloatArgumentType</code>-&gt;<code>FloatArgument</code></li>
+<li><code>LongArgumentType</code>-&gt;<code>LongArgument</code></li>
+</ul>
+<p>Custom arguments are now required to extend <code>StringRepresentableArgument</code> and must be registered to <code>BuiltInRegistries#COMMAND_ARGUMENT_TYPE</code>.</p>
+<h4 id="permissions" tabindex="-1">Permissions</h4>
+<p>Commands using <code>requires</code> are now required to make use of a <code>PermissionProviderCheck</code> rather than a generic <code>Predicate&lt;CommandSourceStack&gt;</code>. As a vanilla example, see <code>Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS)</code>.</p>
+<h3 id="suggestion-providers" tabindex="-1">Suggestion Providers</h3>
+<p>Existing suggestion providers must either be made server-only or serialized.</p>
+<p>Suggestion providers that rely on serverside data can now use <code>SuggestionProviders.serverOnly</code>.</p>
+<pre><code class="language-java"><span class="token keyword">public</span> <span class="token keyword">static</span> <span class="token keyword">final</span> <span class="token class-name">SuggestionProvider</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">CommandSourceStack</span><span class="token punctuation">></span></span> <span class="token constant">ITEMS</span> <span class="token operator">=</span> <span class="token class-name">SuggestionProviders</span><span class="token punctuation">.</span><span class="token function">serverOnly</span><span class="token punctuation">(</span>
+            <span class="token punctuation">(</span>server<span class="token punctuation">,</span> ctx<span class="token punctuation">,</span> builder<span class="token punctuation">)</span> <span class="token operator">-></span> <span class="token class-name">SuggestionContext</span><span class="token punctuation">.</span><span class="token function">suggest</span><span class="token punctuation">(</span>
+                    <span class="token class-name">BuiltInRegistries</span><span class="token punctuation">.</span><span class="token constant">ITEM</span><span class="token punctuation">.</span><span class="token function">keySet</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">stream</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">map</span><span class="token punctuation">(</span><span class="token class-name">Identifier</span><span class="token operator">::</span><span class="token function">toString</span><span class="token punctuation">)</span><span class="token punctuation">,</span> builder
+            <span class="token punctuation">)</span>
+    <span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<p>Otherwise, you’ll need to create a <code>SerializableCustomSuggestion</code> and register its codec (can be <code>SerializableCustomSuggestion.singletonType</code> for a unit codec) to <code>BuiltInRegistries.COMMAND_SUGGESTION_TYPE</code>. A simple vanilla example would be <a href="https://mcsrc.dev/2/26.4-rc-1/net/minecraft/commands/suggestions/SuggestLiteralString"><code>SuggestLiteralString</code></a> or <a href="https://mcsrc.dev/2/26.4-rc-1/net/minecraft/commands/suggestions/SuggestAvailableSounds"><code>SuggestAvailableSounds</code></a></p>
+<h3 id="fluids" tabindex="-1">Fluids</h3>
+<p><code>Fluid</code> classes are no longer abstract or require a seperate flowing and still state. Because of this, various methods requiring a <code>TagKey&lt;Fluid&gt;</code> now use a <code>ResourceKey&lt;Fluid&gt;</code> or <code>Fluid</code>. The <code>Fluid</code> constructor also now requires a <code>Fluid.Properties</code> defining previously hardcoded fluid behaviour.</p>
+<p>Fabric’s fluid extensions are now implemented via injected interfaces on <code>Fluid</code> and <code>Fluid.Properties</code>.</p>
+<pre><code class="language-java"> <span class="token keyword">public</span> <span class="token keyword">static</span> <span class="token keyword">final</span> <span class="token class-name">FlowingFluid</span> <span class="token constant">WATER</span> <span class="token operator">=</span> <span class="token function">register</span><span class="token punctuation">(</span>
+      <span class="token class-name">FluidIds</span><span class="token punctuation">.</span><span class="token constant">WATER</span><span class="token punctuation">,</span>
+      <span class="token keyword">new</span> <span class="token class-name">WaterFluid</span><span class="token punctuation">(</span>
+         <span class="token class-name">Properties</span><span class="token punctuation">.</span><span class="token function">of</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+            <span class="token punctuation">.</span><span class="token function">bucketItem</span><span class="token punctuation">(</span><span class="token class-name">ItemIds</span><span class="token punctuation">.</span><span class="token constant">WATER_BUCKET</span><span class="token punctuation">)</span>
+            <span class="token punctuation">.</span><span class="token function">soundEvent</span><span class="token punctuation">(</span><span class="token class-name">SoundEvents</span><span class="token punctuation">.</span><span class="token constant">BUCKET_FILL</span><span class="token punctuation">)</span>
+            <span class="token punctuation">.</span><span class="token function">dripParticle</span><span class="token punctuation">(</span><span class="token class-name">ParticleTypes</span><span class="token punctuation">.</span><span class="token constant">DRIPPING_WATER</span><span class="token punctuation">)</span>
+            <span class="token punctuation">.</span><span class="token function">explosionResistance</span><span class="token punctuation">(</span><span class="token number">100.0F</span><span class="token punctuation">)</span>
+            <span class="token punctuation">.</span><span class="token function">drag</span><span class="token punctuation">(</span><span class="token number">0.8F</span><span class="token punctuation">)</span>
+            <span class="token punctuation">.</span><span class="token function">fogType</span><span class="token punctuation">(</span><span class="token class-name">FogType</span><span class="token punctuation">.</span><span class="token constant">WATER</span><span class="token punctuation">)</span>
+            <span class="token punctuation">.</span><span class="token function">useCameraPositionForFogDetection</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+            <span class="token punctuation">.</span><span class="token function">fallDistanceMultiplier</span><span class="token punctuation">(</span><span class="token number">0.0F</span><span class="token punctuation">)</span>
+            <span class="token punctuation">.</span><span class="token function">dripstoneTransferProbability</span><span class="token punctuation">(</span><span class="token number">0.17578125</span><span class="token punctuation">)</span>
+            <span class="token punctuation">.</span><span class="token function">pathfindable</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+      <span class="token punctuation">)</span>
+   <span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+<h3 id="screens" tabindex="-1">Screens</h3>
+<p>Methods with access to a <code>GuiGraphicsExtractor</code> no longer provide seperate <code>mouseX</code>, <code>mouseY</code>, or <code>delta</code> variables, as <code>GuiGraphicsExtractor</code> now provides it. In addition, render pipelines used in GUIs are now present in <code>GuiPipeline</code>.</p>
+<pre><code class="language-java"><span class="token annotation punctuation">@Override</span>
+<span class="token keyword">public</span> <span class="token keyword">void</span> <span class="token function">extractRenderState</span><span class="token punctuation">(</span><span class="token class-name">GuiGraphicsExtractor</span> graphics<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    graphics<span class="token punctuation">.</span><span class="token function">blit</span><span class="token punctuation">(</span><span class="token class-name">GuiPipeline</span><span class="token punctuation">.</span><span class="token constant">TEXTURED</span><span class="token punctuation">,</span> texture<span class="token punctuation">,</span> <span class="token number">90</span><span class="token punctuation">,</span> <span class="token number">90</span><span class="token punctuation">,</span> <span class="token number">0</span><span class="token punctuation">,</span> <span class="token number">0</span><span class="token punctuation">,</span> <span class="token number">16</span><span class="token punctuation">,</span> <span class="token number">16</span><span class="token punctuation">,</span> <span class="token number">16</span><span class="token punctuation">,</span> <span class="token number">16</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre>
+<h3 id="block-sound-sets" tabindex="-1">Block Sound Sets</h3>
+<p>Block sound sets are a new data-driven way to dictate block sounds. For more information on the data-driven nature of this API, please see the <a href="https://minecraft.wiki/w/Block_sound_set_definition">Minecraft Wiki</a>. When working in code, replace <code>SoundType</code> with <code>BlockSoundSets</code>, and note that registry access (usually from a level) is required to look up sounds.</p>
+<h3 id="dispense-behaviours" tabindex="-1">Dispense Behaviours</h3>
+<p>Dispense behaviours have also been made data-driven. Mods can now make use of vanilla dispense behaviours by calling <code>.dispensed</code> on an item’s <code>Item.Properties</code> and selecting the appropriate behaviour from <code>DispenseBehaviorIds</code>. For more information on the data-driven nature of this API, please see the <a href="https://minecraft.wiki/w/Dispense_behavior">Minecraft Wiki</a> and the <code>DispenseBehaviourTypes</code> class.</p>
+<h2 id="annotater" tabindex="-1">Annotater</h2>
+<p>Over the past few months, progress has ramped up on <a href="https://github.com/FabricMC/annotater">Annotater</a>, a set of royalty free Javadocs and unpick definitions for the unobfuscated game, built and edited through <a href="https://mcsrc.dev">mcsrc.dev</a>. While it is not yet ready to publish, we’re hoping to have this available to use in Loom soon.</p>
+
+  </div>
+
+  
+
+  <a class="u-url" href="/2026/12/08/264.html" hidden></a>
+</article>
+
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+
+    <p>
+      The contents of this website, unless otherwise indicated, are licensed under a <a rel="license"
+        href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike
+        4.0 International License</a>.
+    </p>
+
+    <p style="font-size: 10px;">
+      NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG.
+    </p>
+
+  </div>
+
+</footer></body>
+
+</html>
