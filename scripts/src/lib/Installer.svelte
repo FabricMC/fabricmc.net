@@ -4,53 +4,55 @@
 
   const win32 = navigator.platform == "Win32"
 
-  let showVersionSelection = false;
   let expertOptions = false;
   let selectedVersion = "";
-  let versions = getDownloads();
+  const versions = getDownloads();
 
   async function getDownloads() {
     const downloads = await getInstallerVersions();
-    selectedVersion = downloads.find(v => v.stable)?.url ?? "";
-    showVersionSelection = downloads[0].stable == false;
-    return downloads;
+    const stable = downloads.find(v => v.stable);
+    selectedVersion = stable?.url ?? "";
+    return {downloads, stable, latest: downloads[0]};
   }
 
-  function showExpertOptions() {
+  function showBetaVersions(latestBetaUrl: string) {
+    selectedVersion = latestBetaUrl;
     expertOptions = true;
-  }
-
-  async function getVersion() {
-    return (await versions).find(v => v.url === selectedVersion);
   }
 </script>
 
 <main>
   {#await versions}
     <p>Loading versions..</p>
-  {:then data}
+  {:then {downloads, stable, latest}}
+    {@const showBeta = latest && !latest.stable && !expertOptions}
+    {@const installerBeta = showBeta && latest.version.startsWith("2.0.")}
+
+    <p>
+      {#if showBeta && stable}
+        Installer Version: {stable.version} (Stable)<br />
+      {/if}
+      {#if installerBeta}
+        Fabric Installer 2.0 is now in beta.
+      {/if}
+      <a href="/2026/12/17/fabric-installer.html">
+        See what's new{installerBeta ? "" : " in Fabric Installer 2.0"}
+      </a>
+      {#if showBeta}
+        · <a href="#installer-version" on:click|preventDefault={() => showBetaVersions(latest.url)}>Show beta versions</a>
+      {/if}
+    </p>
 
     {#if expertOptions}
       Installer Version:
-      <select bind:value={selectedVersion} style="min-width: 200px">
-        {#each data as version}
+      <select id="installer-version" bind:value={selectedVersion} style="min-width: 200px">
+        {#each downloads as version}
           <option value={version.url}>{version.version}</option>
         {/each}
       </select>
 
       <br />
       <br />
-    {:else if showVersionSelection}
-      {#await getVersion() then latest}
-        <p>
-          {#if latest?.stable}Installer Version: {latest.version} (Latest){/if}
-          {#if !expertOptions}
-            <a href={'#'} on:click|preventDefault={showExpertOptions}>
-              Show beta versions
-            </a>
-          {/if}
-        </p>
-      {/await}
     {/if}
 
     <div class="download">
