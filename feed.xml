@@ -4,8 +4,58 @@
   <subtitle>The home of the Fabric mod development toolchain.</subtitle>
   <link href="https://fabricmc.net/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://fabricmc.net/" rel="alternate" type="text/html"/>
-  <updated>2026-12-08T00:00:00.000Z</updated>
+  <updated>2026-12-17T00:00:00.000Z</updated>
   <id>https://fabricmc.net/feed.xml</id>
+  
+  <entry>
+    <title>A new look for the Fabric Installer</title>
+    <link href="https://fabricmc.net/2026/12/17/fabric-installer.html" rel="alternate" type="text/html"/>
+    <published>2026-12-17T00:00:00.000Z</published>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <id>https://fabricmc.net/2026/12/17/fabric-installer</id>
+    <content type="html" xml:base="https://fabricmc.net/2026/12/17/fabric-installer.html">&lt;p&gt;We’ve redesigned the Fabric Installer for version 2.0 and added a simple mod manager.&lt;/p&gt;
+&lt;p&gt;Fabric Installer 2.0 is currently in beta. Click “Show beta versions” on the &lt;a href=&quot;/use/installer/&quot;&gt;download page&lt;/a&gt; to select the latest beta. Please &lt;a href=&quot;https://github.com/FabricMC/fabric-installer/issues&quot;&gt;report any issues on GitHub&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/assets/installer/install-light.png&quot; alt=&quot;The redesigned Fabric Installer in light mode&quot;&gt;&lt;/p&gt;
+&lt;p&gt;The process of installing Fabric hasn’t changed. Select the version of Minecraft you want to play, click “Install” and select Fabric in the Minecraft Launcher.&lt;/p&gt;
+&lt;p&gt;The installer now supports light and dark mode, with both themes based on the colours of the Fabric website.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/assets/installer/install-dark.png&quot; alt=&quot;The Install screen in dark mode&quot;&gt;&lt;/p&gt;
+&lt;h2 id=&quot;mods-manager&quot; tabindex=&quot;-1&quot;&gt;Mods manager&lt;/h2&gt;
+&lt;p&gt;The new Mods tab lists the mods installed for each Fabric instance in the Minecraft Launcher, along with their versions. The mod manager does not download mods from distribution platforms such as Modrinth or CurseForge.&lt;/p&gt;
+&lt;p&gt;Select an instance and click “Add mods…” to add mods you’ve downloaded. The installer uses the mods folder for that instance, even if you’ve changed its game directory. You can also remove mods or open the folder directly.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/assets/installer/mods.png&quot; alt=&quot;The Mods tab showing AppleSkin, Fabric API and a warning for the NeoForge version of Lithium&quot;&gt;&lt;/p&gt;
+&lt;p&gt;The installer highlights files that aren’t Fabric mods. In the example above, the NeoForge version of Lithium is highlighted as it won’t be loaded by Fabric.&lt;/p&gt;
+&lt;h2 id=&quot;server-installation&quot; tabindex=&quot;-1&quot;&gt;Server installation&lt;/h2&gt;
+&lt;p&gt;For many years, we’ve recommended using the &lt;a href=&quot;/use/server/&quot;&gt;online server launcher&lt;/a&gt; for most Fabric servers. You can use the launcher without running the installer first.&lt;/p&gt;
+&lt;p&gt;We’ve moved the legacy server installer to the Help tab. We only recommend using it for versions of Fabric Loader older than 0.12.0, which the online launcher doesn’t support.&lt;/p&gt;
+&lt;h2 id=&quot;technical-changes&quot; tabindex=&quot;-1&quot;&gt;Technical changes&lt;/h2&gt;
+&lt;h3 id=&quot;general&quot; tabindex=&quot;-1&quot;&gt;General&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The redesigned installer has a sidebar and new light and dark themes.&lt;/li&gt;
+&lt;li&gt;The Mods tab lets you add and remove mods for each launcher instance and highlights files that aren’t Fabric mods.&lt;/li&gt;
+&lt;li&gt;The Help tab links to the online server launcher, the legacy server installer, the Fabric documentation and our Discord.&lt;/li&gt;
+&lt;li&gt;The installer now shows success and error messages in the main window.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;java-and-theme-support&quot; tabindex=&quot;-1&quot;&gt;Java and theme support&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;We recommend Java 25 for running the installer (&lt;code&gt;.jar&lt;/code&gt;), although Java 8 is still supported.&lt;/li&gt;
+&lt;li&gt;On Windows and macOS, the installer follows your system’s light or dark mode setting when you run it with Java 25 or later.&lt;/li&gt;
+&lt;li&gt;On Linux, the installer currently uses light mode. We may add support for dark mode on Linux in the future.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;windows&quot; tabindex=&quot;-1&quot;&gt;Windows&lt;/h3&gt;
+&lt;p&gt;We’ve refactored much of the native code that launches the installer on Windows. It now uses C++23 and is built with the Microsoft C++ compiler from Visual Studio 2026.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The Windows executable (&lt;code&gt;.exe&lt;/code&gt;) now requires &lt;strong&gt;64-bit Windows 10 or later&lt;/strong&gt; on x64 or &lt;strong&gt;Windows 11 or later&lt;/strong&gt; on ARM64.
+&lt;ul&gt;
+&lt;li&gt;On older versions of Windows, you can still run the universal installer (&lt;code&gt;.jar&lt;/code&gt;) with Java.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;The &lt;code&gt;.exe&lt;/code&gt; now downloads Java 25 if needed.&lt;/li&gt;
+&lt;li&gt;The installer now warns you if you use “Run as administrator”. It doesn’t need administrator privileges.&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+    <author><name>Fabric</name></author>
+    <summary type="html">We’ve redesigned the Fabric Installer for version 2.0 and added a simple mod manager.</summary>
+  </entry>
   
   <entry>
     <title>Fabric for Minecraft 26.4</title>
@@ -1124,178 +1174,6 @@ nbt&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=
 </content>
     <author><name>Fabric</name></author>
     <summary type="html">A new version of Minecraft is coming soon with some changes that affect most mod makers. As always, we ask all players to be patient, and give mod developers time to update to this new version. We kindly ask everyone not to pester them. We also recommend all players make backups of their worlds.</summary>
-  </entry>
-  
-  <entry>
-    <title>Fabric for Minecraft 1.21.4</title>
-    <link href="https://fabricmc.net/2024/12/02/1214.html" rel="alternate" type="text/html"/>
-    <published>2024-12-02T00:00:00.000Z</published>
-    <updated>2024-12-02T00:00:00.000Z</updated>
-    <id>https://fabricmc.net/2024/12/02/1214</id>
-    <content type="html" xml:base="https://fabricmc.net/2024/12/02/1214.html">&lt;p&gt;Minecraft 1.21.4, the Garden Awakens drop, releases December 3rd. Like with other updates, this drop contains some significant changes affecting mod makers.&lt;/p&gt;
-&lt;p&gt;As always, &lt;strong&gt;we ask all players to be patient, and give mod developers time to update to this new version.&lt;/strong&gt; We kindly ask everyone not to pester them. &lt;strong&gt;We also recommend all players make backups of their worlds.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Here is a list of several major modder-facing changes in this version. Note that all code references are using Yarn mappings; modders using alternative mappings may need to use different names.&lt;/p&gt;
-&lt;h2 id=&quot;fabric-changes&quot; tabindex=&quot;-1&quot;&gt;Fabric changes&lt;/h2&gt;
-&lt;p&gt;Developers should use Loom 1.9 (at the time of writing) to develop mods for Minecraft 1.21.4. Players should install the latest stable version of Fabric Loader (currently 0.16.9).&lt;/p&gt;
-&lt;h3 id=&quot;deprecations-and-removals&quot; tabindex=&quot;-1&quot;&gt;Deprecations and removals&lt;/h3&gt;
-&lt;p&gt;The following deprecated module was removed: &lt;code&gt;fabric-rendering-v0&lt;/code&gt;. &lt;code&gt;FabricModelPredicateProviderRegistry&lt;/code&gt;, which was previously deprecated, was also removed.&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;BuiltinItemRenderer&lt;/code&gt; and &lt;code&gt;BuiltinItemRendererRegistry&lt;/code&gt; from the Rendering v1 module were removed and have been replaced by a transitive access widener to &lt;code&gt;SpecialModelTypes.ID_MAPPER&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;AttachmentRegistry#builder&lt;/code&gt; was deprecated in favor of &lt;code&gt;create&lt;/code&gt; methods. The old method is inconvenient, as it requires explicit type parameters. (See the “Data Attachment Syncing” section for an example.)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;BlockPickInteractionAware&lt;/code&gt; was removed, the new pick item events should be used instead.&lt;/p&gt;
-&lt;h3 id=&quot;breaking-change&quot; tabindex=&quot;-1&quot;&gt;Breaking change&lt;/h3&gt;
-&lt;p&gt;&lt;code&gt;CustomIngredient#getMatchingStacks&lt;/code&gt; must now return a stream, not a list.&lt;/p&gt;
-&lt;!-- NOTE: despite what the semver suggests, Biome API DID NOT receive a breaking change in 24w44a. --&gt;
-&lt;h3 id=&quot;new-fabric-api-changes&quot; tabindex=&quot;-1&quot;&gt;New Fabric API changes&lt;/h3&gt;
-&lt;p&gt;With the help of many contributors, Fabric API has received some new features since the last update blog post:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Convention Tags: Add more tags (JT122406, TelepathicGrunt, IThundxr)&lt;/li&gt;
-&lt;li&gt;Data Attachments: Registration enhancements (forgetmenot13579)&lt;/li&gt;
-&lt;li&gt;Data Attachments: Sync API (Syst3ms)&lt;/li&gt;
-&lt;li&gt;Lifecycle Events: Add &lt;code&gt;ServerChunkEvents.Generate&lt;/code&gt; (jpenilla)&lt;/li&gt;
-&lt;li&gt;Lifecycle Events: Add &lt;code&gt;AFTER_CLIENT_WORLD_CHANGE&lt;/code&gt; (fishshi)&lt;/li&gt;
-&lt;li&gt;Transfer API: Add support for Item-containing Items (BasiqueEvangelist)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;In addition, a longstanding bug that caused language files to not load after overriding &lt;code&gt;assets/minecraft/lang/en_us.json&lt;/code&gt; in a dedicated server mod was fixed.&lt;/p&gt;
-&lt;h4 id=&quot;data-attachment-syncing&quot; tabindex=&quot;-1&quot;&gt;Data Attachment Syncing&lt;/h4&gt;
-&lt;p&gt;Fabric API can now sync data attachments. To make a syncable attachment, call &lt;code&gt;syncWith&lt;/code&gt; inside the builder. The passed packet codec is used to serialize the attached data. Here is how a thirst attachment would look like:&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;&lt;span class=&quot;token keyword&quot;&gt;public&lt;/span&gt; &lt;span class=&quot;token keyword&quot;&gt;static&lt;/span&gt; &lt;span class=&quot;token keyword&quot;&gt;final&lt;/span&gt; &lt;span class=&quot;token class-name&quot;&gt;AttachmentType&lt;/span&gt;&lt;span class=&quot;token generics&quot;&gt;&lt;span class=&quot;token punctuation&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&quot;token class-name&quot;&gt;Integer&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;&gt;&lt;/span&gt;&lt;/span&gt; &lt;span class=&quot;token constant&quot;&gt;THIRST&lt;/span&gt; &lt;span class=&quot;token operator&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;token class-name&quot;&gt;AttachmentRegistry&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token function&quot;&gt;create&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;
-    &lt;span class=&quot;token class-name&quot;&gt;Identifier&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token function&quot;&gt;of&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;token string&quot;&gt;&quot;modid&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;thirst&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-    builder &lt;span class=&quot;token operator&quot;&gt;-&gt;&lt;/span&gt; builder 
-        &lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token function&quot;&gt;initializer&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;token operator&quot;&gt;-&gt;&lt;/span&gt; &lt;span class=&quot;token number&quot;&gt;20&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;token comment&quot;&gt;// start with a default value like hunger&lt;/span&gt;
-        &lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token function&quot;&gt;persistent&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;token class-name&quot;&gt;Codec&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token constant&quot;&gt;INT&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;token comment&quot;&gt;// persist across restarts&lt;/span&gt;
-        &lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token function&quot;&gt;syncWith&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;token class-name&quot;&gt;PacketCodecs&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token constant&quot;&gt;VAR_INT&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;token class-name&quot;&gt;AttachmentSyncPredicate&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token function&quot;&gt;targetOnly&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;token comment&quot;&gt;// only the player's own client needs the value for rendering&lt;/span&gt;
-    &lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;;&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The sync predicate (&lt;code&gt;AttachmentSyncPredicate&lt;/code&gt;) controls who gets the synced data. For example, global data can be synced using &lt;code&gt;all()&lt;/code&gt;. For more granular control, you can also pass a custom predicate.&lt;/p&gt;
-&lt;h4 id=&quot;pick-item-events&quot; tabindex=&quot;-1&quot;&gt;Pick item events&lt;/h4&gt;
-&lt;p&gt;Minecraft 1.21.4 moves the ‘Pick Block’ functionality from the client to the logical server. As such, the existing client events have been replaced with new, server-side ones. This replaces &lt;code&gt;ClientPickBlockApplyCallback&lt;/code&gt;, &lt;code&gt;ClientPickBlockCallback&lt;/code&gt;, and &lt;code&gt;ClientPickBlockGatherCallback&lt;/code&gt;. This change also applies to entities (&lt;code&gt;EntityPickInteractionAware&lt;/code&gt;).&lt;/p&gt;
-&lt;p&gt;The new events are &lt;code&gt;PlayerPickItemEvents#BLOCK&lt;/code&gt; for picking a block and &lt;code&gt;PlayerPickItemEvents#ENTITY&lt;/code&gt; for picking an entity('s spawn egg). Return &lt;code&gt;ItemStack.EMPTY&lt;/code&gt; to stop the picking, and return &lt;code&gt;null&lt;/code&gt; to use the default behavior.&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;&lt;span class=&quot;token class-name&quot;&gt;PlayerPickItemEvents&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token constant&quot;&gt;BLOCK&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token function&quot;&gt;register&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;player&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt; pos&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt; state&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt; requestIncludeData&lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;token operator&quot;&gt;-&gt;&lt;/span&gt; &lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-    &lt;span class=&quot;token keyword&quot;&gt;if&lt;/span&gt; &lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;state&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token function&quot;&gt;isIn&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;token class-name&quot;&gt;MyTags&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token constant&quot;&gt;NOT_PICKABLE&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;token keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;token class-name&quot;&gt;ItemStack&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;token constant&quot;&gt;EMPTY&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;;&lt;/span&gt;
-
-    &lt;span class=&quot;token keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;token keyword&quot;&gt;null&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;;&lt;/span&gt; &lt;span class=&quot;token comment&quot;&gt;// use default behavior&lt;/span&gt;
-&lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;)&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;code&gt;requestIncludeData&lt;/code&gt; is &lt;code&gt;true&lt;/code&gt; if the client requests NBT to be included in the returned item stack (by holding &lt;code&gt;Ctrl&lt;/code&gt; while picking block). This parameter is also available to the entity pick item event, even though vanilla does not use this functionality (spawn eggs do not include the picked entity’s NBT).&lt;/p&gt;
-&lt;p&gt;Note that this only checks if the client is asking NBT data, and does not check game mode or permission level. In vanilla, NBT data is only included for Creative mode players.&lt;/p&gt;
-&lt;h4 id=&quot;client-data-generation&quot; tabindex=&quot;-1&quot;&gt;Client Data Generation&lt;/h4&gt;
-&lt;p&gt;Starting with Minecraft 1.21.4, Mojang has moved a number of data generation classes to the client. Loom 1.9 adds a new option that allows you to run your data generation against the client. See the following example if you are using the &lt;code&gt;fabricApi&lt;/code&gt; utility to set up data generation:&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-diff&quot;&gt;&lt;span class=&quot;token unchanged&quot;&gt;&lt;span class=&quot;token prefix unchanged&quot;&gt; &lt;/span&gt;&lt;span class=&quot;token line&quot;&gt; fabricApi {
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;token deleted-sign deleted&quot;&gt;&lt;span class=&quot;token prefix deleted&quot;&gt;-&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt;     configureDataGeneration()
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;token inserted-sign inserted&quot;&gt;&lt;span class=&quot;token prefix inserted&quot;&gt;+&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt;     configureDataGeneration {
-&lt;/span&gt;&lt;span class=&quot;token prefix inserted&quot;&gt;+&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt;       client = true
-&lt;/span&gt;&lt;span class=&quot;token prefix inserted&quot;&gt;+&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt;     }
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;token unchanged&quot;&gt;&lt;span class=&quot;token prefix unchanged&quot;&gt; &lt;/span&gt;&lt;span class=&quot;token line&quot;&gt; }
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;If you are using the &lt;code&gt;createSourceSet&lt;/code&gt; option, your &lt;code&gt;datagen&lt;/code&gt; source set will now have access to Minecraft’s client-only classes and classes in your &lt;code&gt;client&lt;/code&gt; source set. Other than updating the data generators themselves, no other changes will be necessary.&lt;/p&gt;
-&lt;p&gt;If you are using the &lt;code&gt;splitEnvironmentSourceSets&lt;/code&gt; option but not the &lt;code&gt;createSourceSet&lt;/code&gt; option, you should move your &lt;code&gt;DataGeneratorEntrypoint&lt;/code&gt; implementation from the &lt;code&gt;main&lt;/code&gt; source set to the &lt;code&gt;client&lt;/code&gt; source set.&lt;/p&gt;
-&lt;h4 id=&quot;model-loading-api&quot; tabindex=&quot;-1&quot;&gt;Model Loading API&lt;/h4&gt;
-&lt;p&gt;&lt;code&gt;ModelModifier&lt;/code&gt; events and callbacks have been split; there is now one set for static models and one set for block models. This was necessary because static models use &lt;code&gt;UnbakedModel&lt;/code&gt; and are baked with settings while block models use &lt;code&gt;GroupableModel&lt;/code&gt; (which no longer extends &lt;code&gt;UnbakedModel&lt;/code&gt;) and are not baked with settings. It also allowed cleaning up the identifier getters and providing the &lt;code&gt;BlockState&lt;/code&gt; directly to &lt;code&gt;ModelModifier.OnLoadBlock&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;However, all &lt;code&gt;BeforeBake&lt;/code&gt; and &lt;code&gt;AfterBake&lt;/code&gt; events were removed. This is because their behavior can now be achieved using the &lt;code&gt;OnLoad&lt;/code&gt; events, by wrapping the given model and overriding the &lt;code&gt;bake&lt;/code&gt; method to replace the unbaked model passed to &lt;code&gt;super.bake&lt;/code&gt; (to replicate &lt;code&gt;BeforeBake&lt;/code&gt;) or replace the result of &lt;code&gt;super.bake&lt;/code&gt; (to replicate &lt;code&gt;AfterBake&lt;/code&gt;). This is possible because 1.21.4 made it so the parent of a &lt;code&gt;JsonUnbakedModel&lt;/code&gt; no longer has to be another &lt;code&gt;JsonUnbakedModel&lt;/code&gt;. To make this easier, the utility classes &lt;code&gt;WrapperUnbakedModel&lt;/code&gt; and &lt;code&gt;WrapperGroupableModel&lt;/code&gt; were added, which forward all method calls to a &lt;code&gt;wrapper&lt;/code&gt; field. There were also some minor fundamental issues with &lt;code&gt;BeforeBake&lt;/code&gt; and &lt;code&gt;AfterBake&lt;/code&gt; events, which prompted their removal.&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;ModelModifier.OnLoad&lt;/code&gt; can now accept a &lt;code&gt;null&lt;/code&gt; model, which is a model that was requested during resolution but does not have a corresponding JSON file. With this change, &lt;code&gt;ModelResolver&lt;/code&gt; was removed as its behavior could now be achieved with &lt;code&gt;ModelModifier.OnLoad&lt;/code&gt; with &lt;code&gt;OVERRIDE_PHASE&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;DelegatingUnbakedModel&lt;/code&gt; was removed as &lt;code&gt;GroupableModel&lt;/code&gt; no longer extends &lt;code&gt;UnbakedModel&lt;/code&gt;, so &lt;code&gt;BlockModelResolver&lt;/code&gt;s can no longer use it, which was its original purpose.&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;textureGetter&lt;/code&gt; was removed from &lt;code&gt;ModelModifier&lt;/code&gt; callback contexts as it is now accessible through &lt;code&gt;Baker#getSpriteGetter&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;FRAPI’s &lt;code&gt;WrapperBakedModel&lt;/code&gt; was moved to Model Loading API and was renamed to &lt;code&gt;UnwrappableBakedModel&lt;/code&gt; to avoid conflicts with vanilla’s new &lt;code&gt;WrapperBakedModel&lt;/code&gt;. &lt;code&gt;UnwrappableBakedModel&lt;/code&gt; is also implemented and interface injected on vanilla’s &lt;code&gt;WrapperBakedModel&lt;/code&gt;. A new static &lt;code&gt;UnwrappableBakedModel#unwrap&lt;/code&gt; method was added which accepts a &lt;code&gt;Predicate&lt;/code&gt; saying when to stop unwrapping. See the documentation for more details.&lt;/p&gt;
-&lt;h2 id=&quot;minecraft-changes&quot; tabindex=&quot;-1&quot;&gt;Minecraft changes&lt;/h2&gt;
-&lt;h3 id=&quot;block-models&quot; tabindex=&quot;-1&quot;&gt;Block Models&lt;/h3&gt;
-&lt;p&gt;Previously, block entities could choose whether they rendered their block model in addition to any custom block entity rendering. This method has been removed, as now all block entities render their block models:&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-diff&quot;&gt;&lt;span class=&quot;token deleted-sign deleted&quot;&gt;&lt;span class=&quot;token prefix deleted&quot;&gt;-&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt; @Override
-&lt;/span&gt;&lt;span class=&quot;token prefix deleted&quot;&gt;-&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt; protected BlockRenderType getRenderType(BlockState state) {
-&lt;/span&gt;&lt;span class=&quot;token prefix deleted&quot;&gt;-&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt;     return BlockRenderType.ENTITYBLOCK_ANIMATED;
-&lt;/span&gt;&lt;span class=&quot;token prefix deleted&quot;&gt;-&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt; }
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;While block models were already used to provide particle textures in these cases, mods should still ensure their block entities’ block models are correct.&lt;/p&gt;
-&lt;h3 id=&quot;item-models&quot; tabindex=&quot;-1&quot;&gt;Item Models&lt;/h3&gt;
-&lt;p&gt;Similar to the blockstate definition json files found in &lt;code&gt;assets/&amp;lt;namespace&amp;gt;/blockstates&lt;/code&gt;, items now utilize new item model definition json files in &lt;code&gt;assets/&amp;lt;namespace&amp;gt;/items&lt;/code&gt; to determine which models to use.&lt;/p&gt;
-&lt;p&gt;These can be quite simple…&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;&lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-  &lt;span class=&quot;token property&quot;&gt;&quot;model&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-    &lt;span class=&quot;token property&quot;&gt;&quot;type&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;minecraft:model&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-    &lt;span class=&quot;token property&quot;&gt;&quot;model&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;modid:item/my_item&quot;&lt;/span&gt;
-  &lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;
-&lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;or more complex…&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;&lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-  &lt;span class=&quot;token property&quot;&gt;&quot;model&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-    &lt;span class=&quot;token property&quot;&gt;&quot;type&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;minecraft:condition&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-    &lt;span class=&quot;token property&quot;&gt;&quot;property&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;minecraft:fishing_rod/cast&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-    &lt;span class=&quot;token property&quot;&gt;&quot;on_false&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-      &lt;span class=&quot;token property&quot;&gt;&quot;type&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;minecraft:model&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-      &lt;span class=&quot;token property&quot;&gt;&quot;model&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;modid:item/netherite_fishing_rod&quot;&lt;/span&gt;
-    &lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-    &lt;span class=&quot;token property&quot;&gt;&quot;on_true&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-      &lt;span class=&quot;token property&quot;&gt;&quot;type&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;minecraft:model&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-      &lt;span class=&quot;token property&quot;&gt;&quot;model&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;modid:item/netherite_fishing_rod_cast&quot;&lt;/span&gt;
-    &lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;
-  &lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;
-&lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;utilising conditions and other logic to determine which model to use.&lt;/p&gt;
-&lt;p&gt;They also control applying color tints to item textures.&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-json&quot;&gt;&lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-  &lt;span class=&quot;token property&quot;&gt;&quot;model&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-    &lt;span class=&quot;token property&quot;&gt;&quot;type&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;minecraft:model&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-    &lt;span class=&quot;token property&quot;&gt;&quot;model&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;minecraft:item/template_spawn_egg&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-    &lt;span class=&quot;token property&quot;&gt;&quot;tints&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token punctuation&quot;&gt;[&lt;/span&gt;
-      &lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;token property&quot;&gt;&quot;type&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;minecraft:constant&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-        &lt;span class=&quot;token property&quot;&gt;&quot;value&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token number&quot;&gt;6925483&lt;/span&gt;
-      &lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-      &lt;span class=&quot;token punctuation&quot;&gt;{&lt;/span&gt;
-        &lt;span class=&quot;token property&quot;&gt;&quot;type&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token string&quot;&gt;&quot;minecraft:constant&quot;&lt;/span&gt;&lt;span class=&quot;token punctuation&quot;&gt;,&lt;/span&gt;
-        &lt;span class=&quot;token property&quot;&gt;&quot;value&quot;&lt;/span&gt;&lt;span class=&quot;token operator&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;token number&quot;&gt;12238402&lt;/span&gt;
-      &lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;
-    &lt;span class=&quot;token punctuation&quot;&gt;]&lt;/span&gt;
-  &lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;
-&lt;span class=&quot;token punctuation&quot;&gt;}&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;These tints can be constant or based on other factors such as potion contents, map colors, etc.&lt;/p&gt;
-&lt;p&gt;As a result of these files being introduced, blocks whose item models previously simply referred to their block model no longer require a separate item model file, as the block model is referred to in the model definition file instead. For example,&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-diff&quot;&gt;&lt;span class=&quot;token deleted-sign deleted&quot;&gt;&lt;span class=&quot;token prefix deleted&quot;&gt;-&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt; {
-&lt;/span&gt;&lt;span class=&quot;token prefix deleted&quot;&gt;-&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt;  &quot;parent&quot;: &quot;modid:block/maple_planks&quot;
-&lt;/span&gt;&lt;span class=&quot;token prefix deleted&quot;&gt;-&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt; }
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;at &lt;code&gt;assets/modid/models/item/maple_planks.json&lt;/code&gt; can be removed, in favor of&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;language-diff&quot;&gt;&lt;span class=&quot;token inserted-sign inserted&quot;&gt;&lt;span class=&quot;token prefix inserted&quot;&gt;+&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt; {
-&lt;/span&gt;&lt;span class=&quot;token prefix inserted&quot;&gt;+&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt;  &quot;model&quot;: {
-&lt;/span&gt;&lt;span class=&quot;token prefix inserted&quot;&gt;+&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt;    &quot;type&quot;: &quot;minecraft:model&quot;,
-&lt;/span&gt;&lt;span class=&quot;token prefix inserted&quot;&gt;+&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt;    &quot;model&quot;: &quot;modid:block/maple_planks&quot;
-&lt;/span&gt;&lt;span class=&quot;token prefix inserted&quot;&gt;+&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt;  }
-&lt;/span&gt;&lt;span class=&quot;token prefix inserted&quot;&gt;+&lt;/span&gt;&lt;span class=&quot;token line&quot;&gt; }
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;in &lt;code&gt;assets/modid/items/maple_planks.json&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;Additionally, &lt;code&gt;ItemColors&lt;/code&gt; and related APIs for tinting items have been removed, as item color tints are now controlled by these files.&lt;/p&gt;
-&lt;p&gt;For further information, these jsons are well documented on &lt;a href=&quot;https://minecraft.wiki/w/Items_model_definition&quot;&gt;the vanilla Minecraft wiki here&lt;/a&gt; and all the ones used by vanilla items can be easily found in the game files.&lt;/p&gt;
-&lt;p&gt;For modders using data generation, these can be generated much like any other JSON asset.&lt;/p&gt;
-&lt;h3 id=&quot;miscellaneous&quot; tabindex=&quot;-1&quot;&gt;Miscellaneous&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Resource Metadata files now use Codec serializers&lt;/li&gt;
-&lt;li&gt;Equipment assets were moved from &lt;code&gt;assets/&amp;lt;namespace&amp;gt;/models/equipment&lt;/code&gt; to &lt;code&gt;assets/&amp;lt;namespace&amp;gt;/equipment&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;The &lt;code&gt;minecraft:tall_flowers&lt;/code&gt; block tag was removed&lt;/li&gt;
-&lt;li&gt;The &lt;code&gt;minecraft:flowers&lt;/code&gt;, &lt;code&gt;minecraft:tall_flowers&lt;/code&gt;, and &lt;code&gt;minecraft:trim_templates&lt;/code&gt; item tags were removed&lt;/li&gt;
-&lt;li&gt;The &lt;code&gt;minecraft:herobrine&lt;/code&gt; entity was removed&lt;/li&gt;
-&lt;li&gt;Trim Material jsons no longer specify an item model index, as trimmed items now use separate item models for each material&lt;/li&gt;
-&lt;li&gt;Textures for item outlines shown in empty slots in certain GUIs are now located in &lt;code&gt;assets/&amp;lt;namespace&amp;gt;/textures/gui/sprites/container/slot&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&quot;yarn-changes&quot; tabindex=&quot;-1&quot;&gt;Yarn changes&lt;/h2&gt;
-&lt;p&gt;There have been many changes to Yarn mappings to reflect refactors to the vanilla game, fix issues with the mappings, or to otherwise improve them.&lt;/p&gt;
-&lt;p&gt;Some notable examples include:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;The &lt;code&gt;net/minecraft/data/client&lt;/code&gt; package got moved to &lt;code&gt;net/minecraft/client/data&lt;/code&gt;, to reflect the classes now being client-only&lt;/li&gt;
-&lt;li&gt;To match this, the &lt;code&gt;net/minecraft/data/server&lt;/code&gt; package was removed and its contents moved down to &lt;code&gt;net/minecraft/data&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;All references to &lt;code&gt;xp&lt;/code&gt; got changed to &lt;code&gt;experience&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;BlockStateModelGenerator.TintType&lt;/code&gt; was changed to &lt;code&gt;BlockStateModelGenerator.CrossType&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;CherryLeavesBlock&lt;/code&gt; was changed to &lt;code&gt;ParticleLeavesBlock&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;CherryLeavesParticle&lt;/code&gt; was changed to &lt;code&gt;LeavesParticle&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;LichenGrower&lt;/code&gt; was changed to &lt;code&gt;MultifaceGrower&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;EntityModelLoader&lt;/code&gt; was changed to &lt;code&gt;LoadedEntityModels&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;CocoaBeansTreeDecorator&lt;/code&gt; was changed to &lt;code&gt;CocoaTreeDecorator&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;BakedQuad#colorIndex&lt;/code&gt; was changed to &lt;code&gt;tintIndex&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-</content>
-    <author><name>Fabric</name></author>
-    <summary type="html">Minecraft 1.21.4, the Garden Awakens drop, releases December 3rd. Like with other updates, this drop contains some significant changes affecting mod makers.</summary>
   </entry>
   
 </feed>

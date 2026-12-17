@@ -1,7 +1,7 @@
-import { A as e, B as t, C as n, D as r, E as i, F as a, I as o, L as s, M as c, N as l, O as u, P as d, T as f, a as p, b as m, c as h, f as g, g as _, h as v, j as y, k as b, l as x, m as S, n as C, o as w, p as T, s as E, t as D, u as O, v as k, w as A, x as j, y as M, z as N } from "./index-client-C1cRk3Js.js";
-import "./legacy-BXS2B6ev.js";
+import { A as e, B as t, C as n, D as r, E as i, F as a, L as o, M as s, N as c, O as l, P as u, R as d, T as f, V as p, a as m, b as h, c as g, f as _, g as v, h as y, j as b, k as x, l as S, m as C, n as w, o as T, p as E, s as D, t as O, u as k, v as A, w as j, x as M, y as N } from "./index-client-CoTaCCOR.js";
+import "./legacy-BPJw9fvF.js";
 import { c as P, d as F, l as I, o as L, r as R, t as z } from "./Api-00IyWCtj.js";
-import B from "./DownloadIcon-Dx6AF_oA.js";
+import B from "./DownloadIcon-BPW9grPI.js";
 import { a as V, c as H, i as U, l as W, n as G, o as K, r as q, s as J, t as ee, u as te } from "./minecraft-BzvMyynV.js";
 //#region \0rolldown/runtime.js
 var Y = Object.create, ne = Object.defineProperty, re = Object.getOwnPropertyDescriptor, ie = Object.getOwnPropertyNames, ae = Object.getPrototypeOf, oe = Object.prototype.hasOwnProperty, X = (e, t) => () => (t || (e((t = { exports: {} }).exports, t), e = null), t.exports), se = (e, t, n, r) => {
@@ -3785,10 +3785,10 @@ async function Kt(e) {
 }
 //#endregion
 //#region scripts/src/lib/Template.svelte
-var qt = j("<p class=\"svelte-8wpoko\">Choose a name for your new mod.</p>"), Jt = j("<p class=\"svelte-8wpoko\">Choose a name for your new mod. The mod ID will be <code class=\"svelte-8wpoko\"> </code>. <a class=\"svelte-8wpoko\">Use custom id</a></p>"), Yt = j("<li style=\"color: red\" class=\"svelte-8wpoko\"> </li>"), Xt = j("<!> <br class=\"svelte-8wpoko\"/>", 1), Zt = j("<div class=\"form-line svelte-8wpoko\"><h3 class=\"svelte-8wpoko\">Mod ID:</h3> <hr class=\"svelte-8wpoko\"/> <p class=\"svelte-8wpoko\">Enter the modid you wish to use for your mod. <a class=\"svelte-8wpoko\">Use default</a></p> <!> <input id=\"mod-id\" class=\"svelte-8wpoko\"/></div>"), Qt = j("<option class=\"svelte-8wpoko\"> </option>"), $t = j("<div class=\"svelte-8wpoko\"><div class=\"option-container svelte-8wpoko\"><input id=\"mojmap\" type=\"checkbox\" class=\"option-input svelte-8wpoko\"/> <label for=\"mojmap\" class=\"option-label svelte-8wpoko\">Mojang Mappings</label></div> <p class=\"option-body svelte-8wpoko\">Use Mojang's official mappings rather than Yarn. Note that Mojang's mappings come with a usable yet more restrictive license than Yarn. Use them at your own risk.</p></div>"), en = j("<div class=\"svelte-8wpoko\"><div class=\"option-container svelte-8wpoko\"><input id=\"datagen\" type=\"checkbox\" class=\"option-input svelte-8wpoko\"/> <label for=\"datagen\" class=\"option-label svelte-8wpoko\">Data Generation</label></div> <p class=\"option-body svelte-8wpoko\">This option configures the <a href=\"https://docs.fabricmc.net/develop/data-generation/setup\" class=\"svelte-8wpoko\">Fabric Data Generation API</a> in your mod. This allows you to generate resources such as recipes from code at build time.</p></div>"), tn = j("<div class=\"svelte-8wpoko\"><div class=\"option-container svelte-8wpoko\"><input id=\"splitSources\" type=\"checkbox\" class=\"option-input svelte-8wpoko\"/> <label for=\"splitSources\" class=\"option-label svelte-8wpoko\">Split client and common sources</label></div> <p class=\"option-body svelte-8wpoko\">A common source of server crashes comes from calling client only code when installed on a server.\n                This option configures your mod to be built from two source sets, client and main.\n                This enforces a clear separation between the client and server code.</p></div>"), nn = j("<a class=\"button primary download-button svelte-8wpoko\"><!> Generating...</a>"), rn = j("<a class=\"button primary large download-button svelte-8wpoko\"><!> Download Template (.ZIP)</a>"), an = j("<div class=\"template svelte-8wpoko\"><div class=\"form-line svelte-8wpoko\"><h3 class=\"svelte-8wpoko\">Mod Name:</h3> <hr class=\"svelte-8wpoko\"/> <!> <input id=\"project-name\" class=\"svelte-8wpoko\"/> <!></div> <!> <div class=\"form-line svelte-8wpoko\"><h3 class=\"svelte-8wpoko\">Package Name:</h3> <hr class=\"svelte-8wpoko\"/> <p class=\"svelte-8wpoko\">Choose a unique package name for your new mod. The package name\n                should be unique to you. If you are unsure about this use <code class=\"svelte-8wpoko\">name.modid</code>.</p> <input id=\"package-name\" class=\"svelte-8wpoko\"/> <!></div> <div class=\"form-line svelte-8wpoko\"><h3 class=\"svelte-8wpoko\">Minecraft Version:</h3> <hr class=\"svelte-8wpoko\"/> <p class=\"svelte-8wpoko\">Select the version of Minecraft that you wish to use for your\n                mod.</p> <select id=\"minecraft-version\" style=\"min-width: 200px\" class=\"svelte-8wpoko\"></select></div> <hr class=\"svelte-8wpoko\"/> <br class=\"svelte-8wpoko\"/> <h4 class=\"svelte-8wpoko\">Advanced Options:</h4> <div class=\"svelte-8wpoko\"><div class=\"option-container svelte-8wpoko\"><input id=\"kotlin\" type=\"checkbox\" class=\"option-input svelte-8wpoko\"/> <label for=\"kotlin\" class=\"option-label svelte-8wpoko\">Kotlin Programming Language</label></div> <p class=\"option-body svelte-8wpoko\"><a href=\"https://kotlinlang.org/\" class=\"svelte-8wpoko\">Kotlin</a> is a alternative programming language that can be used to develop mods.\n                The <a href=\"https://github.com/FabricMC/fabric-language-kotlin\" class=\"svelte-8wpoko\">Fabric Kotlin language adapter</a> is used to enable support for creating Fabric Kotlin mods.</p></div> <!> <!> <!> <div class=\"svelte-8wpoko\"><div class=\"option-container svelte-8wpoko\"><input id=\"gradleKotlin\" type=\"checkbox\" class=\"option-input svelte-8wpoko\"/> <label for=\"gradleKotlin\" class=\"option-label svelte-8wpoko\">Kotlin Build Script</label></div> <p class=\"option-body svelte-8wpoko\">The Gradle build script will use the Kotlin programming language instead of Groovy.</p></div> <br class=\"svelte-8wpoko\"/> <!></div>"), on = j("<p style=\"color: red\"> </p> <p>For support please visit one of our <a href=\"/discuss/\">community discussion</a> groups.</p>", 1), sn = j("<p>Loading data <span>...</span></p>");
-function cn(j, P) {
-	s(P, !1);
-	let F = d(), I = d(), L = d(), R = d(), z = d(), U = d(), G = d(), q = d(), J = d("Template Mod"), Y = d("com.example"), ne = d(!1), re = d(!0), ie = d(!1), ae = d(!0), oe = d(!1), X = d(), se = d(!1), ce = Promise.all([Ht()]).then(([e]) => (a(q, e.find((e) => e.stable).version), { game: e }));
+var qt = M("<p class=\"svelte-8wpoko\">Choose a name for your new mod.</p>"), Jt = M("<p class=\"svelte-8wpoko\">Choose a name for your new mod. The mod ID will be <code class=\"svelte-8wpoko\"> </code>. <a class=\"svelte-8wpoko\">Use custom id</a></p>"), Yt = M("<li style=\"color: red\" class=\"svelte-8wpoko\"> </li>"), Xt = M("<!> <br class=\"svelte-8wpoko\"/>", 1), Zt = M("<div class=\"form-line svelte-8wpoko\"><h3 class=\"svelte-8wpoko\">Mod ID:</h3> <hr class=\"svelte-8wpoko\"/> <p class=\"svelte-8wpoko\">Enter the modid you wish to use for your mod. <a class=\"svelte-8wpoko\">Use default</a></p> <!> <input id=\"mod-id\" class=\"svelte-8wpoko\"/></div>"), Qt = M("<option class=\"svelte-8wpoko\"> </option>"), $t = M("<div class=\"svelte-8wpoko\"><div class=\"option-container svelte-8wpoko\"><input id=\"mojmap\" type=\"checkbox\" class=\"option-input svelte-8wpoko\"/> <label for=\"mojmap\" class=\"option-label svelte-8wpoko\">Mojang Mappings</label></div> <p class=\"option-body svelte-8wpoko\">Use Mojang's official mappings rather than Yarn. Note that Mojang's mappings come with a usable yet more restrictive license than Yarn. Use them at your own risk.</p></div>"), en = M("<div class=\"svelte-8wpoko\"><div class=\"option-container svelte-8wpoko\"><input id=\"datagen\" type=\"checkbox\" class=\"option-input svelte-8wpoko\"/> <label for=\"datagen\" class=\"option-label svelte-8wpoko\">Data Generation</label></div> <p class=\"option-body svelte-8wpoko\">This option configures the <a href=\"https://docs.fabricmc.net/develop/data-generation/setup\" class=\"svelte-8wpoko\">Fabric Data Generation API</a> in your mod. This allows you to generate resources such as recipes from code at build time.</p></div>"), tn = M("<div class=\"svelte-8wpoko\"><div class=\"option-container svelte-8wpoko\"><input id=\"splitSources\" type=\"checkbox\" class=\"option-input svelte-8wpoko\"/> <label for=\"splitSources\" class=\"option-label svelte-8wpoko\">Split client and common sources</label></div> <p class=\"option-body svelte-8wpoko\">A common source of server crashes comes from calling client only code when installed on a server.\n                This option configures your mod to be built from two source sets, client and main.\n                This enforces a clear separation between the client and server code.</p></div>"), nn = M("<a class=\"button primary download-button svelte-8wpoko\"><!> Generating...</a>"), rn = M("<a class=\"button primary large download-button svelte-8wpoko\"><!> Download Template (.ZIP)</a>"), an = M("<div class=\"template svelte-8wpoko\"><div class=\"form-line svelte-8wpoko\"><h3 class=\"svelte-8wpoko\">Mod Name:</h3> <hr class=\"svelte-8wpoko\"/> <!> <input id=\"project-name\" class=\"svelte-8wpoko\"/> <!></div> <!> <div class=\"form-line svelte-8wpoko\"><h3 class=\"svelte-8wpoko\">Package Name:</h3> <hr class=\"svelte-8wpoko\"/> <p class=\"svelte-8wpoko\">Choose a unique package name for your new mod. The package name\n                should be unique to you. If you are unsure about this use <code class=\"svelte-8wpoko\">name.modid</code>.</p> <input id=\"package-name\" class=\"svelte-8wpoko\"/> <!></div> <div class=\"form-line svelte-8wpoko\"><h3 class=\"svelte-8wpoko\">Minecraft Version:</h3> <hr class=\"svelte-8wpoko\"/> <p class=\"svelte-8wpoko\">Select the version of Minecraft that you wish to use for your\n                mod.</p> <select id=\"minecraft-version\" style=\"min-width: 200px\" class=\"svelte-8wpoko\"></select></div> <hr class=\"svelte-8wpoko\"/> <br class=\"svelte-8wpoko\"/> <h4 class=\"svelte-8wpoko\">Advanced Options:</h4> <div class=\"svelte-8wpoko\"><div class=\"option-container svelte-8wpoko\"><input id=\"kotlin\" type=\"checkbox\" class=\"option-input svelte-8wpoko\"/> <label for=\"kotlin\" class=\"option-label svelte-8wpoko\">Kotlin Programming Language</label></div> <p class=\"option-body svelte-8wpoko\"><a href=\"https://kotlinlang.org/\" class=\"svelte-8wpoko\">Kotlin</a> is a alternative programming language that can be used to develop mods.\n                The <a href=\"https://github.com/FabricMC/fabric-language-kotlin\" class=\"svelte-8wpoko\">Fabric Kotlin language adapter</a> is used to enable support for creating Fabric Kotlin mods.</p></div> <!> <!> <!> <div class=\"svelte-8wpoko\"><div class=\"option-container svelte-8wpoko\"><input id=\"gradleKotlin\" type=\"checkbox\" class=\"option-input svelte-8wpoko\"/> <label for=\"gradleKotlin\" class=\"option-label svelte-8wpoko\">Kotlin Build Script</label></div> <p class=\"option-body svelte-8wpoko\">The Gradle build script will use the Kotlin programming language instead of Groovy.</p></div> <br class=\"svelte-8wpoko\"/> <!></div>"), on = M("<p style=\"color: red\"> </p> <p>For support please visit one of our <a href=\"/discuss/\">community discussion</a> groups.</p>", 1), sn = M("<p>Loading data <span>...</span></p>");
+function cn(M, P) {
+	d(P, !1);
+	let F = u(), I = u(), L = u(), R = u(), z = u(), U = u(), G = u(), q = u(), J = u("Template Mod"), Y = u("com.example"), ne = u(!1), re = u(!0), ie = u(!1), ae = u(!0), oe = u(!1), X = u(), se = u(!1), ce = Promise.all([Ht()]).then(([e]) => (a(q, e.find((e) => e.stable).version), { game: e }));
 	function Z(e) {
 		if (e !== void 0) return te(e, f(X) === void 0);
 	}
@@ -3859,110 +3859,110 @@ function cn(j, P) {
 		a(U, ee(f(X)));
 	}), r(() => f(Y), () => {
 		a(G, Qe(f(Y)));
-	}), u(), D();
-	var ge = m(), Q = y(ge);
-	_(Q, () => ce, (n) => {
-		var r = sn(), i = l(e(r));
-		t(r), b(() => g(i, "font-family: Comic Relief;")), M(n, r);
+	}), l(), O();
+	var ge = h(), Q = b(ge);
+	v(Q, () => ce, (t) => {
+		var n = sn(), r = c(e(n));
+		p(n), x(() => _(r, "font-family: Comic Relief;")), N(t, n);
 	}, (r, o) => {
-		var s = an(), u = e(s), d = l(e(u), 4), m = (e) => {
+		var l = an(), u = e(l), d = c(e(u), 4), h = (e) => {
 			var t = qt();
-			M(e, t);
-		}, g = (r) => {
-			var i = Jt(), a = l(e(i)), o = c(a, !0), s = l(a, 2);
-			h(s, "href", ""), t(i), b(() => k(o, f(F))), n("click", s, C(me)), M(r, i);
+			N(e, t);
+		}, _ = (t) => {
+			var r = Jt(), i = c(e(r)), a = s(i, !0), o = c(i, 2);
+			g(o, "href", ""), p(r), x(() => A(a, f(F))), n("click", o, w(me)), N(t, r);
 		};
-		v(d, (e) => {
-			f(X) == null ? e(g, -1) : e(m);
+		y(d, (e) => {
+			f(X) == null ? e(_, -1) : e(h);
 		});
-		var _ = l(d, 2);
-		E(_);
-		var D = l(_, 2), j = (e) => {
-			var t = Xt(), n = y(t);
-			T(n, 1, () => f(z), S, (e, t) => {
-				var n = Yt(), r = c(n, !0);
-				b(() => k(r, f(t))), M(e, n);
-			}), N(2), M(e, t);
+		var v = c(d, 2);
+		D(v);
+		var O = c(v, 2), M = (e) => {
+			var n = Xt(), r = b(n);
+			E(r, 1, () => f(z), C, (e, t) => {
+				var n = Yt(), r = s(n, !0);
+				x(() => A(r, f(t))), N(e, n);
+			}), t(2), N(e, n);
 		};
-		v(D, (e) => {
-			f(z) != null && e(j);
-		}), t(u);
-		var P = l(u, 2), V = (r) => {
-			var i = Zt(), o = l(e(i), 4), s = l(e(o));
-			h(s, "href", ""), t(o);
-			var u = l(o, 2), d = (e) => {
-				var t = Xt(), n = y(t);
-				T(n, 1, () => f(U), S, (e, t) => {
-					var n = Yt(), r = c(n, !0);
-					b(() => k(r, f(t))), M(e, n);
-				}), N(2), M(e, t);
+		y(O, (e) => {
+			f(z) != null && e(M);
+		}), p(u);
+		var P = c(u, 2), V = (r) => {
+			var i = Zt(), o = c(e(i), 4), l = c(e(o));
+			g(l, "href", ""), p(o);
+			var u = c(o, 2), d = (e) => {
+				var n = Xt(), r = b(n);
+				E(r, 1, () => f(U), C, (e, t) => {
+					var n = Yt(), r = s(n, !0);
+					x(() => A(r, f(t))), N(e, n);
+				}), t(2), N(e, n);
 			};
-			v(u, (e) => {
+			y(u, (e) => {
 				f(U) != null && e(d);
 			});
-			var p = l(u, 2);
-			E(p), t(i), n("click", s, C(he)), w(p, () => f(X), (e) => a(X, e)), M(r, i);
+			var m = c(u, 2);
+			D(m), p(i), n("click", l, w(he)), T(m, () => f(X), (e) => a(X, e)), N(r, i);
 		};
-		v(P, (e) => {
+		y(P, (e) => {
 			f(X) != null && e(V);
 		});
-		var H = l(P, 2), W = l(e(H), 6);
-		E(W);
-		var K = l(W, 2);
-		T(K, 1, () => f(G), S, (e, t) => {
-			var n = Yt(), r = c(n, !0);
-			b(() => k(r, f(t))), M(e, n);
-		}), t(H);
-		var ee = l(H, 2), te = l(e(ee), 6);
-		T(te, 5, () => (A(f(o)), i(() => f(o).game)), S, (e, t) => {
-			var n = Qt(), r = c(n, !0), a = {};
-			b(() => {
-				k(r, (f(t), i(() => f(t).version))), a !== (a = (f(t), i(() => f(t).version))) && (n.value = (n.__value = a) ?? "");
-			}), M(e, n);
-		}), t(te), O(te), t(ee);
-		var ce = l(ee, 8), Z = e(ce), de = e(Z);
-		E(de), N(2), t(Z), N(2), t(ce);
-		var fe = l(ce, 2), ge = (n) => {
+		var H = c(P, 2), W = c(e(H), 6);
+		D(W);
+		var K = c(W, 2);
+		E(K, 1, () => f(G), C, (e, t) => {
+			var n = Yt(), r = s(n, !0);
+			x(() => A(r, f(t))), N(e, n);
+		}), p(H);
+		var ee = c(H, 2), te = c(e(ee), 6);
+		E(te, 5, () => (j(f(o)), i(() => f(o).game)), C, (e, t) => {
+			var n = Qt(), r = s(n, !0), a = {};
+			x(() => {
+				A(r, (f(t), i(() => f(t).version))), a !== (a = (f(t), i(() => f(t).version))) && (n.value = (n.__value = a) ?? "");
+			}), N(e, n);
+		}), p(te), k(te), p(ee);
+		var ce = c(ee, 8), Z = e(ce), de = e(Z);
+		D(de), t(2), p(Z), t(2), p(ce);
+		var fe = c(ce, 2), ge = (n) => {
 			var r = $t(), i = e(r), o = e(i);
-			E(o), N(2), t(i), N(2), t(r), p(o, () => f(re), (e) => a(re, e)), M(n, r);
+			D(o), t(2), p(i), t(2), p(r), m(o, () => f(re), (e) => a(re, e)), N(n, r);
 		};
-		v(fe, (e) => {
+		y(fe, (e) => {
 			f(R) || e(ge);
 		});
-		var Q = l(fe, 2), _e = (n) => {
+		var Q = c(fe, 2), _e = (n) => {
 			var r = en(), i = e(r), o = e(i);
-			E(o), N(2), t(i), N(2), t(r), p(o, () => f(ie), (e) => a(ie, e)), M(n, r);
+			D(o), t(2), p(i), t(2), p(r), m(o, () => f(ie), (e) => a(ie, e)), N(n, r);
 		};
-		v(Q, (e) => {
+		y(Q, (e) => {
 			f(I) && e(_e);
 		});
-		var ve = l(Q, 2), ye = (n) => {
+		var ve = c(Q, 2), ye = (n) => {
 			var r = tn(), i = e(r), o = e(i);
-			E(o), N(2), t(i), N(2), t(r), p(o, () => f(ae), (e) => a(ae, e)), M(n, r);
+			D(o), t(2), p(i), t(2), p(r), m(o, () => f(ae), (e) => a(ae, e)), N(n, r);
 		};
-		v(ve, (e) => {
+		y(ve, (e) => {
 			f(L) && e(ye);
 		});
-		var be = l(ve, 2), xe = e(be), Se = e(xe);
-		E(Se), N(2), t(xe), N(2), t(be);
-		var Ce = l(be, 4), we = (n) => {
+		var be = c(ve, 2), xe = e(be), Se = e(xe);
+		D(Se), t(2), p(xe), t(2), p(be);
+		var Ce = c(be, 4), we = (n) => {
 			var r = nn();
-			h(r, "href", "");
+			g(r, "href", "");
 			var i = e(r);
-			B(i, {}), N(), t(r), M(n, r);
+			B(i, {}), t(), p(r), N(n, r);
 		}, Te = (r) => {
 			var i = rn();
-			h(i, "href", "");
+			g(i, "href", "");
 			var a = e(i);
-			B(a, {}), N(), t(i), n("click", i, C(le)), M(r, i);
+			B(a, {}), t(), p(i), n("click", i, w(le)), N(r, i);
 		};
-		v(Ce, (e) => {
+		y(Ce, (e) => {
 			f(se) ? e(we) : e(Te, -1);
-		}), t(s), w(_, () => f(J), (e) => a(J, e)), n("blur", _, ue), n("keyup", W, pe), w(W, () => f(Y), (e) => a(Y, e)), x(te, () => f(q), (e) => a(q, e)), p(de, () => f(ne), (e) => a(ne, e)), p(Se, () => f(oe), (e) => a(oe, e)), M(r, s);
-	}, (e, t) => {
-		var n = on(), r = y(n), a = c(r);
-		N(2), b(() => k(a, `Error: ${A(f(t)), i(() => f(t).message) ?? ""}`)), M(e, n);
-	}), M(j, ge), o();
+		}), p(l), T(v, () => f(J), (e) => a(J, e)), n("blur", v, ue), n("keyup", W, pe), T(W, () => f(Y), (e) => a(Y, e)), S(te, () => f(q), (e) => a(q, e)), m(de, () => f(ne), (e) => a(ne, e)), m(Se, () => f(oe), (e) => a(oe, e)), N(r, l);
+	}, (e, n) => {
+		var r = on(), a = b(r), o = s(a);
+		t(2), x(() => A(o, `Error: ${j(f(n)), i(() => f(n).message) ?? ""}`)), N(e, r);
+	}), N(M, ge), o();
 }
 //#endregion
 export { cn as default };

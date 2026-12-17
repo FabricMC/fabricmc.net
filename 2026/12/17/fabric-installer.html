@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A new look for the Fabric Installer | Fabric</title>
+  <meta name="description" content="We’ve redesigned the Fabric Installer for version 2.0 and added a simple mod manager.">
+  <link rel="canonical" href="https://fabricmc.net/2026/12/17/fabric-installer.html">
+  <meta property="og:title" content="A new look for the Fabric Installer">
+  <meta property="og:description" content="We’ve redesigned the Fabric Installer for version 2.0 and added a simple mod manager.">
+  <meta property="og:url" content="https://fabricmc.net/2026/12/17/fabric-installer.html">
+  <meta property="og:site_name" content="Fabric">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary">
+  <meta property="twitter:title" content="A new look for the Fabric Installer">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"A new look for the Fabric Installer","description":"We’ve redesigned the Fabric Installer for version 2.0 and added a simple mod manager.","url":"https://fabricmc.net/2026/12/17/fabric-installer.html","datePublished":"2026-12-17T00:00:00.000Z","dateModified":"2026-12-17T00:00:00.000Z"}</script>
+  <meta property="article:published_time" content="2026-12-17T00:00:00.000Z">
+  <link rel="stylesheet" href="/assets/main-325255e3a04b.css">
+  <link rel="stylesheet" media="(prefers-color-scheme: dark)" href="/assets/dark-1d3db0ae3ed5.css">
+  <link type="application/atom+xml" rel="alternate" href="https://fabricmc.net/feed.xml" title="Fabric">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon.png">
+</head>
+<body><header class="site-header" role="banner">
+
+  <div class="wrapper">
+    <div class="site-header-logo">
+      <a class="site-title" rel="author" href="/"><img src="/assets/logo.png" style="image-rendering: pixelated;" width="52" height="56" alt="charset"></img> Fabric</a>
+    </div>
+      <nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger">
+          
+            <a class="page-link" href="/use/installer/">
+              Download
+            </a>
+          
+            <a class="page-link" href="/blog/">
+              Blog
+            </a>
+          
+            <a class="page-link" href="/develop/">
+              Develop
+            </a>
+          
+            <a class="page-link" href="/discuss/">
+              Discuss
+            </a>
+          
+            <a class="page-link" href="https://docs.fabricmc.net/">
+              Docs
+            </a>
+          
+        </div>
+      </nav>
+  </div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">A new look for the Fabric Installer</h1>
+    <p class="post-meta">
+      <time class="dt-published" datetime="2026-12-17T00:00:00.000Z" itemprop="datePublished">Dec 17, 2026
+      </time></p>
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    <p>We’ve redesigned the Fabric Installer for version 2.0 and added a simple mod manager.</p>
+<p>Fabric Installer 2.0 is currently in beta. Click “Show beta versions” on the <a href="/use/installer/">download page</a> to select the latest beta. Please <a href="https://github.com/FabricMC/fabric-installer/issues">report any issues on GitHub</a>.</p>
+<p><img src="/assets/installer/install-light.png" alt="The redesigned Fabric Installer in light mode"></p>
+<p>The process of installing Fabric hasn’t changed. Select the version of Minecraft you want to play, click “Install” and select Fabric in the Minecraft Launcher.</p>
+<p>The installer now supports light and dark mode, with both themes based on the colours of the Fabric website.</p>
+<p><img src="/assets/installer/install-dark.png" alt="The Install screen in dark mode"></p>
+<h2 id="mods-manager" tabindex="-1">Mods manager</h2>
+<p>The new Mods tab lists the mods installed for each Fabric instance in the Minecraft Launcher, along with their versions. The mod manager does not download mods from distribution platforms such as Modrinth or CurseForge.</p>
+<p>Select an instance and click “Add mods…” to add mods you’ve downloaded. The installer uses the mods folder for that instance, even if you’ve changed its game directory. You can also remove mods or open the folder directly.</p>
+<p><img src="/assets/installer/mods.png" alt="The Mods tab showing AppleSkin, Fabric API and a warning for the NeoForge version of Lithium"></p>
+<p>The installer highlights files that aren’t Fabric mods. In the example above, the NeoForge version of Lithium is highlighted as it won’t be loaded by Fabric.</p>
+<h2 id="server-installation" tabindex="-1">Server installation</h2>
+<p>For many years, we’ve recommended using the <a href="/use/server/">online server launcher</a> for most Fabric servers. You can use the launcher without running the installer first.</p>
+<p>We’ve moved the legacy server installer to the Help tab. We only recommend using it for versions of Fabric Loader older than 0.12.0, which the online launcher doesn’t support.</p>
+<h2 id="technical-changes" tabindex="-1">Technical changes</h2>
+<h3 id="general" tabindex="-1">General</h3>
+<ul>
+<li>The redesigned installer has a sidebar and new light and dark themes.</li>
+<li>The Mods tab lets you add and remove mods for each launcher instance and highlights files that aren’t Fabric mods.</li>
+<li>The Help tab links to the online server launcher, the legacy server installer, the Fabric documentation and our Discord.</li>
+<li>The installer now shows success and error messages in the main window.</li>
+</ul>
+<h3 id="java-and-theme-support" tabindex="-1">Java and theme support</h3>
+<ul>
+<li>We recommend Java 25 for running the installer (<code>.jar</code>), although Java 8 is still supported.</li>
+<li>On Windows and macOS, the installer follows your system’s light or dark mode setting when you run it with Java 25 or later.</li>
+<li>On Linux, the installer currently uses light mode. We may add support for dark mode on Linux in the future.</li>
+</ul>
+<h3 id="windows" tabindex="-1">Windows</h3>
+<p>We’ve refactored much of the native code that launches the installer on Windows. It now uses C++23 and is built with the Microsoft C++ compiler from Visual Studio 2026.</p>
+<ul>
+<li>The Windows executable (<code>.exe</code>) now requires <strong>64-bit Windows 10 or later</strong> on x64 or <strong>Windows 11 or later</strong> on ARM64.
+<ul>
+<li>On older versions of Windows, you can still run the universal installer (<code>.jar</code>) with Java.</li>
+</ul>
+</li>
+<li>The <code>.exe</code> now downloads Java 25 if needed.</li>
+<li>The installer now warns you if you use “Run as administrator”. It doesn’t need administrator privileges.</li>
+</ul>
+
+  </div>
+
+  
+
+  <a class="u-url" href="/2026/12/17/fabric-installer.html" hidden></a>
+</article>
+
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+
+    <p>
+      The contents of this website, unless otherwise indicated, are licensed under a <a rel="license"
+        href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike
+        4.0 International License</a>.
+    </p>
+
+    <p style="font-size: 10px;">
+      NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG.
+    </p>
+
+  </div>
+
+</footer></body>
+
+</html>

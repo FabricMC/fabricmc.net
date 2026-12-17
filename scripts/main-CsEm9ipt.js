@@ -1,4 +1,4 @@
-import { _ as e } from "./index-client-C1cRk3Js.js";
+import { _ as e } from "./index-client-CoTaCCOR.js";
 //#region \0rolldown_dynamic_import_helper.js
 var t = (e, t, n) => {
 	let r = t.lastIndexOf("?"), i = e[r === -1 || r < t.lastIndexOf("/") ? t : t.slice(0, r)];
@@ -10,15 +10,15 @@ var t = (e, t, n) => {
 //#region scripts/src/main.ts
 function n(e) {
 	return (() => t(/* #__PURE__ */ Object.assign({
-		"./lib/Documentation.svelte": () => import("./Documentation-C7fFOvQH.js"),
-		"./lib/DownloadIcon.svelte": () => import("./DownloadIcon-Dx6AF_oA.js"),
-		"./lib/Installer.svelte": () => import("./Installer-D14m_vz7.js"),
-		"./lib/LegacyVersion.svelte": () => import("./LegacyVersion-Cj3GOrOl.js"),
-		"./lib/MCUpdater.svelte": () => import("./MCUpdater-BYUUW-S3.js"),
-		"./lib/Server.svelte": () => import("./Server-Bjwel803.js"),
-		"./lib/Technic.svelte": () => import("./Technic-MOh6Q7Fo.js"),
-		"./lib/Template.svelte": () => import("./Template-eTwrQWaZ.js"),
-		"./lib/Versions.svelte": () => import("./Versions-3BorZl4k.js")
+		"./lib/Documentation.svelte": () => import("./Documentation-C2DwwUh-.js"),
+		"./lib/DownloadIcon.svelte": () => import("./DownloadIcon-BPW9grPI.js"),
+		"./lib/Installer.svelte": () => import("./Installer-BWkvVGJc.js"),
+		"./lib/LegacyVersion.svelte": () => import("./LegacyVersion-DIr37oAZ.js"),
+		"./lib/MCUpdater.svelte": () => import("./MCUpdater-DyCEjQee.js"),
+		"./lib/Server.svelte": () => import("./Server-DVsiBhyV.js"),
+		"./lib/Technic.svelte": () => import("./Technic-COayO5Cc.js"),
+		"./lib/Template.svelte": () => import("./Template-FLzfjrBO.js"),
+		"./lib/Versions.svelte": () => import("./Versions-B42cbDDG.js")
 	}), `./lib/${e}.svelte`, 3));
 }
 var r = {

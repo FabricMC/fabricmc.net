@@ -1,14 +1,14 @@
-import { A as e, B as t, C as n, F as r, I as i, L as a, N as o, P as s, T as c, r as l, t as u, x as d, y as f } from "./index-client-C1cRk3Js.js";
-import "./legacy-BXS2B6ev.js";
+import { A as e, C as t, F as n, L as r, N as i, P as a, R as o, T as s, V as c, r as l, t as u, x as d, y as f } from "./index-client-CoTaCCOR.js";
+import "./legacy-BPJw9fvF.js";
 import { s as p } from "./Api-00IyWCtj.js";
-import m from "./LegacyVersion-Cj3GOrOl.js";
+import m from "./LegacyVersion-DIr37oAZ.js";
 //#region scripts/src/lib/Technic.svelte
 var h = d("<main><!> <br/> <button class=\"button primary large\">Download bin/version.json file</button></main>");
 function g(d, g) {
-	a(g, !1);
-	let _ = s();
+	o(g, !1);
+	let _ = a();
 	async function v() {
-		let { selectedGameVersion: e, loaderVersion: t } = await c(_).getSelectedVersions();
+		let { selectedGameVersion: e, loaderVersion: t } = await s(_).getSelectedVersions();
 		b("version.json", await y(e, t));
 	}
 	async function y(e, t) {
@@ -30,9 +30,9 @@ function g(d, g) {
 	}
 	u();
 	var x = h(), S = e(x);
-	l(m(S, { $$legacy: !0 }), (e) => r(_, e), () => c(_));
-	var C = o(S, 4);
-	t(x), n("click", C, v), f(d, x), i();
+	l(m(S, { $$legacy: !0 }), (e) => n(_, e), () => s(_));
+	var C = i(S, 4);
+	c(x), t("click", C, v), f(d, x), r();
 }
 //#endregion
 export { g as default };
