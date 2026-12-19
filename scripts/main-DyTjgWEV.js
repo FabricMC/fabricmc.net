@@ -17,7 +17,7 @@ function n(e) {
 		"./lib/MCUpdater.svelte": () => import("./MCUpdater-DyCEjQee.js"),
 		"./lib/Server.svelte": () => import("./Server-DVsiBhyV.js"),
 		"./lib/Technic.svelte": () => import("./Technic-COayO5Cc.js"),
-		"./lib/Template.svelte": () => import("./Template-FLzfjrBO.js"),
+		"./lib/Template.svelte": () => import("./Template-BQpTCby4.js"),
 		"./lib/Versions.svelte": () => import("./Versions-B42cbDDG.js")
 	}), `./lib/${e}.svelte`, 3));
 }
